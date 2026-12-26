@@ -75,4 +75,4 @@ Synergy is Jeremy's general operating model for long projects with Claude: WELFA
 
 ## Status
 
-Local only, from 26 Dec 2026: not on GitHub yet. The audit run from here (`shared/repo/claude/retrolib-audit.sh`) finds the repos beside LIBFORGE.
+Set up 26 Dec 2026; on GitHub at https://github.com/cspjst/LIBFORGE. Clone it beside the libraries, in `cspjst/`. The audit run from here (`shared/repo/claude/retrolib-audit.sh`) finds the repos beside LIBFORGE.

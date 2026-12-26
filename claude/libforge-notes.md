@@ -4,7 +4,7 @@ Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/
 
 ## Start here (handover, 26 Dec 2026)
 
-**State:** set up by Claude at Jeremy's request on 26 Dec 2026. Local only (`git init`, no remote): Jeremy chose not to create it on GitHub yet. No Trello board (Jeremy).
+**State:** set up by Claude at Jeremy's request on 26 Dec 2026, first locally; later that day Jeremy asked for the remote, and Claude created https://github.com/cspjst/LIBFORGE, public like the libraries, with the README's first line as the description and topics retrocomputing, dos, 8086, c99, open-watcom, ibm-pc, claude-code, developer-workflow. No Trello board (Jeremy).
 
 **What it is:** the master copies of every file the eight RETROLIB repos share, `sync.sh` to copy them out, and a README explaining how Jeremy and Claude work. See README.md.
 
@@ -18,4 +18,3 @@ Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/
 
 **Changes made with it (26 Dec):** the agreement names LIBFORGE as the master; the setup guide's steps 5 and 7 take the shared files from `sync.sh`; its glyph table has an F, for LIBFORGE's banner; the audit finds the root from inside LIBFORGE and checks the copies; `cspjst/CLAUDE.md` points here. In the eight repos these are synced but uncommitted.
 
-**Open:** whether LIBFORGE goes on GitHub, and public or private (Jeremy).
