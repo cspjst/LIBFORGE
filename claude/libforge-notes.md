@@ -16,5 +16,5 @@ Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/
 
 **Checked (26 Dec):** in a scratch copy of the eight repos and LIBFORGE, `sync.sh` updated the 27 copies that the LIBFORGE edits changed and then reported none; the audit, run from a repo and from LIBFORGE, passed every repo but ACTORLIB (its `gfx_cga.c` has no author header, Jeremy's file); a repo made by following the guide with `sync.sh NEWLIB` passed the audit with `--build`; a copy changed in one repo was reported by both the audit and `sync.sh --check`. Then synced for real.
 
-**Changes made with it (26 Dec):** the agreement names LIBFORGE as the master; the setup guide's steps 5 and 7 take the shared files from `sync.sh`; its glyph table has an F, for LIBFORGE's banner; the audit finds the root from inside LIBFORGE and checks the copies; `cspjst/CLAUDE.md` points here. In the eight repos these are synced but uncommitted.
+**Changes made with it (26 Dec):** the agreement names LIBFORGE as the master; the setup guide's steps 5 and 7 take the shared files from `sync.sh`; its glyph table has an F, for LIBFORGE's banner; the audit finds the root from inside LIBFORGE and checks the copies; `cspjst/CLAUDE.md` points here. Synced, committed and pushed in all eight repos (26 Dec).
 
