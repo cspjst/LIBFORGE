@@ -1,0 +1,14 @@
+# CLAUDE.md
+
+Work happens in one of the RETROLIB library repos below this folder (ACTORLIB, BIOSLIB, CGALIB, DOSLIB, DSALIB, ENVLIB, MEMLIB, MOUSELIB).
+
+Before anything else, read that repo's files, in this order:
+1. `claude/claude-agreement.md`: persona, working style, AI policy. It wins over everything else here.
+2. `claude/<repo>-notes.md`: state, conventions, decisions, handover.
+3. `claude/<repo>-historiography.md`: why things are the way they are. If it is missing, the agreement says to start it.
+
+To add a library, or to check that the repos still follow the shared conventions: `retrolib-new-repo.md`, `retrolib-c-style.md` and `retrolib-audit.sh` in this folder (copies are in each repo's `claude/`).
+
+`LIBFORGE/` holds the master copies of every shared file, this one included: change them there and run `LIBFORGE/sync.sh`. Its README explains how the work is done.
+
+At the end of a session, update `claude/<repo>-notes.md` in that repo, not this file.
