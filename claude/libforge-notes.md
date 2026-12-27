@@ -2,6 +2,11 @@
 
 Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/repo/claude/claude-agreement.md` first: LIBFORGE keeps its master copy there, not in `claude/`, so that the audit doesn't take LIBFORGE for a ninth library (it finds repos by `claude/claude-agreement.md`).
 
+## Handover (27 Dec 2026)
+
+- **Audit: init / deinit considerations (Jeremy asked, Claude wrote; 80c86b7):** `retrolib-audit.sh` prints `consider:` lines for each type in a library's own headers with `x_new` but no `x_init`, or `x_init` and `x_free` but no `x_deinit`. Jeremy: "more nuanced so to flag for consideration more than anything": they don't fail a repo or change the exit status. Synced to the eight repos and the cspjst root, committed in each, and pushed.
+- First flags: CGALIB `cga_hi_bmp_slice` (no deinit, rightly: it owns nothing), CGALIB `cga_hi_bmp_strip` (no init), ACTORLIB `actor_cursor` (no deinit).
+
 ## Start here (handover, 26 Dec 2026)
 
 **State:** set up by Claude at Jeremy's request on 26 Dec 2026, first locally; later that day Jeremy asked for the remote, and Claude created https://github.com/cspjst/LIBFORGE, public like the libraries, with the README's first line as the description and topics retrocomputing, dos, 8086, c99, open-watcom, ibm-pc, claude-code, developer-workflow. No Trello board (Jeremy).
