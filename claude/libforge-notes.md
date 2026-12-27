@@ -6,6 +6,7 @@ Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/
 
 - **Audit: init / deinit considerations (Jeremy asked, Claude wrote; 80c86b7):** `retrolib-audit.sh` prints `consider:` lines for each type in a library's own headers with `x_new` but no `x_init`, or `x_init` and `x_free` but no `x_deinit`. Jeremy: "more nuanced so to flag for consideration more than anything": they don't fail a repo or change the exit status. Synced to the eight repos and the cspjst root, committed in each, and pushed.
 - First flags: CGALIB `cga_hi_bmp_slice` (no deinit, rightly: it owns nothing), CGALIB `cga_hi_bmp_strip` (no init), ACTORLIB `actor_cursor` (no deinit).
+- **Minimum versions in full (Jeremy asked, Claude wrote; 27 Dec, late):** the setup guide's version template adds `XXX_VERSION_FULL` (`0xMMmmpp`), step 5 says minimums are `0xMMmmpp` compared with `<LIB>_VERSION_FULL`, and the README Minimum column gives full versions. The audit flags a repo without `_FULL`, a minimum in the old 4-digit form, or a check comparing `<LIB>_VERSION`. All eight repos changed and re-released to match (ACTORLIB notes, 27 Dec).
 
 ## Start here (handover, 26 Dec 2026)
 
