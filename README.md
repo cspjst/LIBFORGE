@@ -24,6 +24,7 @@ RETROLIB is a family of C99 and 8086 assembly libraries for the IBM PC, XT and c
 | `shared/repo/src/transfer.sh` | releases a library: builds its .lib, copies it and the headers to `lib/` and `include/`; refuses on any warning | every repo's `src/` |
 | `shared/repo/src/vendor.sh` | copies a sibling's release into `src/include/` and `src/lib/`, and updates the README's table | every repo's `src/` |
 | `shared/repo/gitignore` | the standard `.gitignore` | every repo's root, as `.gitignore` |
+| `shared/repo/src/README.md` | a table of the standard files in `src/` and what each is for | every repo's `src/` |
 | `shared/repo/src/compile_flags.txt` | include paths for clangd (Zed) | every repo's `src/` |
 | `shared/cspjst/CLAUDE.md` | the pointer Claude Code reads first in `cspjst/` | `cspjst/` |
 | `sync.sh` | copies all of the above out | |

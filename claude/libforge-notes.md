@@ -9,6 +9,7 @@ Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/
 - The audit checks the files in `src/`, and flags any of the five left at a root.
 - `sync.sh` only adds and updates: a master that moves leaves its old copies behind, to be removed in each repo.
 - Checked: the audit with `--build` on all nine; in a scratch copy, a release, a vendoring, and a new repo made from the guide.
+- **`src/README.md`** (Jeremy asked, Claude wrote): a shared table of the standard files and folders in `src/`. It is the same in every repo, so it leaves out one-offs (ENVLIB's `nschk.sh`, CGALIB's `BENCH/` and `.old` files).
 - Older notes that say `./transfer.sh`, `./vendor.sh` or a root `README.md.in` mean the files now in `src/`.
 
 ## Handover (27 Dec 2026)
