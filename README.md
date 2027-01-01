@@ -21,15 +21,15 @@ RETROLIB is a family of C99 and 8086 assembly libraries for the IBM PC, XT and c
 | `shared/repo/claude/retrolib-new-repo.md` | how to set up a new library, step by step, with a scaffold script; section 9 lists the conventions every repo follows | every repo's `claude/`, and `cspjst/` |
 | `shared/repo/claude/retrolib-c-style.md` | the C style, drawn from Jeremy's code and signed off by him | every repo's `claude/`, and `cspjst/` |
 | `shared/repo/claude/retrolib-audit.sh` | checks every repo against the guide and the style | every repo's `claude/`, and `cspjst/` |
-| `shared/repo/transfer.sh` | releases a library: builds its .lib, copies it and the headers to `lib/` and `include/`; refuses on any warning | every repo's root |
-| `shared/repo/vendor.sh` | copies a sibling's release into `src/include/` and `src/lib/`, and updates the README's table | every repo's root |
+| `shared/repo/src/transfer.sh` | releases a library: builds its .lib, copies it and the headers to `lib/` and `include/`; refuses on any warning | every repo's `src/` |
+| `shared/repo/src/vendor.sh` | copies a sibling's release into `src/include/` and `src/lib/`, and updates the README's table | every repo's `src/` |
 | `shared/repo/gitignore` | the standard `.gitignore` | every repo's root, as `.gitignore` |
-| `shared/repo/compile_flags.txt` | include paths for clangd (Zed) | every repo's root |
+| `shared/repo/src/compile_flags.txt` | include paths for clangd (Zed) | every repo's `src/` |
 | `shared/cspjst/CLAUDE.md` | the pointer Claude Code reads first in `cspjst/` | `cspjst/` |
 | `sync.sh` | copies all of the above out | |
 | `claude/` | LIBFORGE's own notes and historiography | |
 
-`.clangd` is not shared: ACTORLIB's adds the define CMake passes (`GFX_CGA`). The setup guide's scaffold writes the base one.
+`src/.clangd` is not shared: ACTORLIB's adds the define CMake passes (`GFX_CGA`). The setup guide's scaffold writes the base one.
 
 ## How the work is divided
 

@@ -7,7 +7,7 @@
 #   NEWLIB    also sync into these folders, for a new repo that has no claude/claude-agreement.md yet
 #
 # A repo is any folder beside LIBFORGE with claude/claude-agreement.md.
-#   shared/repo/*          -> each repo's root, and claude/ (shared/repo/gitignore becomes .gitignore)
+#   shared/repo/*          -> each repo's root, claude/ and src/ (shared/repo/gitignore becomes .gitignore)
 #   shared/repo/claude/retrolib-*   -> the cspjst root too
 #   shared/cspjst/CLAUDE.md         -> the cspjst root
 

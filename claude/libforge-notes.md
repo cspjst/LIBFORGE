@@ -2,6 +2,15 @@
 
 Owner: Jeremy; Claude keeps it current at the end of each session. Read `shared/repo/claude/claude-agreement.md` first: LIBFORGE keeps its master copy there, not in `claude/`, so that the audit doesn't take LIBFORGE for a ninth library (it finds repos by `claude/claude-agreement.md`).
 
+## Handover (1 Jan 2027): a short root
+
+- **Five files moved from every repo's root into `src/`** (Jeremy asked, Claude did): `.clangd`, `compile_flags.txt`, `transfer.sh`, `vendor.sh`, `README.md.in`. Jeremy: "the longer that first list is on github the less likely people will scroll down". Run `src/transfer.sh` and `src/vendor.sh CGA`.
+- The masters are in `shared/repo/src/`. `compile_flags.txt` now has `-I.` and `-Iinclude`. Each `src/CMakeLists.txt` reads `README.md.in` from beside it.
+- The audit checks the files in `src/`, and flags any of the five left at a root.
+- `sync.sh` only adds and updates: a master that moves leaves its old copies behind, to be removed in each repo.
+- Checked: the audit with `--build` on all nine; in a scratch copy, a release, a vendoring, and a new repo made from the guide.
+- Older notes that say `./transfer.sh`, `./vendor.sh` or a root `README.md.in` mean the files now in `src/`.
+
 ## Handover (27 Dec 2026)
 
 - **Audit: init / deinit considerations (Jeremy asked, Claude wrote; 80c86b7):** `retrolib-audit.sh` prints `consider:` lines for each type in a library's own headers with `x_new` but no `x_init`, or `x_init` and `x_free` but no `x_deinit`. Jeremy: "more nuanced so to flag for consideration more than anything": they don't fail a repo or change the exit status. Synced to the eight repos and the cspjst root, committed in each, and pushed.
