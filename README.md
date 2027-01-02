@@ -9,7 +9,7 @@
 ```
 # How the RETROLIB libraries are made and kept in step: the working agreement with Claude, the shared conventions, and the tools.
 
-RETROLIB is a family of C99 and 8086 assembly libraries for the IBM PC, XT and clones, built with Open Watcom: ACTORLIB, BIOSLIB, CGALIB, DOSLIB, DSALIB, ENVLIB, FXPLIB, MEMLIB, MOUSELIB and PRNGLIB, each its own repo. LIBFORGE isn't a library. It holds the master copies of everything the ten share, and this README explains how they are used.
+RETROLIB is a family of C99 and 8086 assembly libraries for the IBM PC, XT and clones, built with Open Watcom: ACTORLIB, BIOSLIB, CGALIB, DOSLIB, DSALIB, ENVLIB, FXPLIB, HGALIB, MEMLIB, MOUSELIB and PRNGLIB, each its own repo. LIBFORGE isn't a library. It holds the master copies of everything the eleven share, and this README explains how they are used.
 
 > I write my own code and use Claude for code review, test harnesses and planning; it writes library code only when I ask.
 

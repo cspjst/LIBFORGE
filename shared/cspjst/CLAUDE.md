@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Work happens in one of the RETROLIB library repos below this folder (ACTORLIB, BIOSLIB, CGALIB, DOSLIB, DSALIB, ENVLIB, FXPLIB, MEMLIB, MOUSELIB, PRNGLIB).
+Work happens in one of the RETROLIB library repos below this folder (ACTORLIB, BIOSLIB, CGALIB, DOSLIB, DSALIB, ENVLIB, FXPLIB, HGALIB, MEMLIB, MOUSELIB, PRNGLIB).
 
 Before anything else, read that repo's files, in this order:
 1. `claude/claude-agreement.md`: persona, working style, AI policy. It wins over everything else here.
