@@ -47,7 +47,7 @@ Chats are compacted and deleted, so the memory lives in git, beside the code:
 - `claude/<repo>-notes.md`: the state of the repo, its settled decisions, and the handover to the next session.
 - `claude/<repo>-historiography.md`: the dated, sourced story of why the design is the way it is. A hook prints it into every session at startup.
 
-A session starts with "startup": Claude reads the three files, checks every repo against GitHub, and reads the Trello board. It ends with Claude updating the notes and the historiography, then committing them.
+A session starts with "startup": Claude says which Claude it is (each repo has its own, such as actor_claude or hga_claude), reads the three files, checks every repo against GitHub, and reads the Trello board. It ends with Claude updating the notes and the historiography, then committing them.
 
 ## How a convention is made
 
